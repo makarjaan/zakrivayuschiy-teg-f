@@ -3,9 +3,9 @@ name: Tests
 on:
   push:
     branches:
-      - '**'
+      - "**"
     tags:
-      - '**'
+      - "**"
 
 jobs:
   tests:
@@ -31,4 +31,4 @@ jobs:
       - name: Tests
         uses: ./.github/actions/test-project-action
         with:
-          project: 'zakrivayuschiy-teg-f'
+          project: "zakrivayuschiy-teg-f"
