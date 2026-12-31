@@ -130,14 +130,14 @@
 }
 
 .card__text + .card__text {
-  margin-block-start: 27px;
+  margin-block-start: 25px;
 }
 
 .card__actions {
   display: flex;
   justify-content: flex-end;
   align-items: center;
-  gap: 4px;
+  gap: 6px;
   margin-block-start: 25px;
 }
 
@@ -223,7 +223,7 @@
 .save-button {
   margin-block-start: 50px;
   margin-inline: auto;
-  padding: 15px 19px;
+  padding: 15px 17px;
 }
 
 .button__icon {
